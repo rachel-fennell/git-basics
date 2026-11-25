@@ -9,7 +9,7 @@ List your module tags, verify them on GitHub, inspect the repository as it was a
 3. Created a test tag and added it then deleted it
 4. Created a V1.0.0 tag 
 
-##Commands
+## Commands
 git tag --list
 git ls-remote --tags origin 'module-*'
 git tag module-01 a26833523338dde74f7800d15ec00dd2450b6190
@@ -30,7 +30,7 @@ git tag -a v1.0.0 -m "Git Basics course complete"
 git show v1.0.0
 git push origin v1.0.0
 
-##Results
+## Results
 * [new tag]         module-02 -> module-02
  * [new tag]         module-03 -> module-03
 * [new tag]         module-01 -> module-01
@@ -71,5 +71,5 @@ commit eb82678c9ccb1afbb0ef1332c8549baedbbfbe79 (HEAD -> main, tag: v1.0.0, orig
 * [new tag]         v1.0.0 -> v1.0.0
 
 
-##Observations
+## Observations
 Found finding the right code for the test tag part slightly hard as it wasn't really listed in exercise. Was able to find the correct code from the git directory instead. The rest was pretty straightforward and simple to do.
